@@ -34,8 +34,8 @@ pip install -e .
 
 ```
 ```bash
-man clone-git https://github.com/llvm/llvm-project.git
-cd llvm-project.git
+man clone-git https://github.com/auraecosystem/llvm.git
+cd llvm
 ```
 ---
 
